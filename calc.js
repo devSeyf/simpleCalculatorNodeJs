@@ -34,3 +34,10 @@ var op = readline.question("Please enter an operator: ");
 var calc = new Calculation(num1, num2, op);
 
 calc.result();
+
+
+
+
+const [,,firstName,lastName] = process.argv;
+
+console.log("Your name is ");
